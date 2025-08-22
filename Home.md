@@ -1,6 +1,12 @@
 # Django-sovelluksen tuotantoympäristö Debianille
 Django-sovelluksen tuotantoympäristö poikeaa sovelluskehityksen aikaisesta ympäristöstä, jossa ei ole riittävää suojausta vihamielistä käyttäjää ajatellen. Seuraavass kuvassa on periaatekaavio tuotantoympäristössä käytettävistä palvelimista ja palveluista:
 
-<img width="691" height="948" alt="image" src="https://github.com/user-attachments/assets/10e0ac97-9fee-46cc-9ed4-aff8d1a19925" />
+<img width="714" height="831" alt="Djangojuttu" src="https://github.com/user-attachments/assets/c551c4f2-ad3e-4e4b-b34a-fcaacbfb9ad9" />
 
 **NGINX** on web-palvelu, joka toimii edustapalvelimena ja näkyy sekä internet-käyttäjille että lähiverkon ja langattoman lähiverkon verkon käyttäjille. Django-sovelluksen tietokantana on **PostgreSQL**-tietokantapalvelu, jossa säilytetään sovelluksen muuttuvia tietoja. **Gunicorn** on web-palvelu, joka luo yhteyden Django-sovellukseen. Käyttäjät muodostavat yhteyden NGINX-palvelimeen, joka ohjaa liikenteen Gunicorn:lle. Tarvittaessa edustapalvelimella voidaan ottaa käyttöön HTTPS-protokolla, jolloin liikenne työasemien ja palvelimen välillä saadaan salattua. Gunicorn-Django-PostgreSQL-liikenne voidaan jätää salaamatta, koska se tapahtuu ainoastaan koneen sisäisenä liikenteenä.
+
+## NGINX
+NGINX (Engine X) on Web- ja välityspalvelin (reverse proxy), jolla voidaan suojata varsinaisia web-palvelimia hyökkäyksiltä tai tehdä tasausta (local balancing). [Esimerkki NGINX-palvelimen käyttämisestä edustapalvelimena](https://github.com/TiviOpetus/Jtuki/wiki/NGINX-palvelin.)
+
+## Gunicorn
+Gunicorn (Grenn Unicorn) on **WSGI**-palvelin (Web Server Gateway Interface), jonka tehtävänä on ottaa selaimen tai edustapalvelimen sille lähettämät HTTP- tai HTTPS-sanomat ja muuntaa ne Django-sovelluksen ymmärtämiksi funktioiksi. Django luo tätä tarkoitusta varten tiedoston, joka sisältää tarvittavat funktiot.
