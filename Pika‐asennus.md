@@ -55,13 +55,23 @@ GRANT ALL PRIVILEGES ON DATABASE varasto TO postgres;
 ```
 
 Poistu tulkista ja palaa takaisin ensimmäiseksi käyttäjäksi
-```
+```sql
 \q
 exit
 exit
 ```
 ## Repositorion kloonaus
+Varmista, että olet ensimmäisenä käyttäjänä (user) kotihakemistossa.
 
+Koloonaa **Githubista** sovelluksen repositorio
+```
+git clone https://github.com/dildorababaerova/varasto
+```
+
+Siirry varasto-hakemistoon.
+```
+cd varasto
+```
 ## Virtuaaliympäristön luonti
 
 ## Django
