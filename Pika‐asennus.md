@@ -36,7 +36,7 @@ Aseta `postgres`-käyttäjän salasana
 sudo passwd postgres
 ```
 
-Vaihda käyttäjäksi postgres
+Vaihda käyttäjäksi `postgres`
 ```
 sudo su postgres
 ```
@@ -46,7 +46,7 @@ Käynnistä SQL-tulkki
 psql
 ```
 
-Luo tietokanta varasto ja käyttäjä stockuser sekä määrittele käyttöoikeudet:
+Luo tietokanta `varasto` ja käyttäjä `stockuser` sekä määrittele käyttöoikeudet:
 ```sql
 CREATE USER stockuser WITH PASSWORD 'Q2werty';
 CREATE DATABASE varasto;
@@ -62,7 +62,7 @@ exit
 ```
 
 ## Repositorion kloonaus
-Varmista, että olet ensimmäisenä käyttäjänä (user) kotihakemistossa.
+Varmista, että olet ensimmäisenä käyttäjänä (`user`) kotihakemistossa.
 
 Koloonaa **Githubista** sovelluksen repositorio
 ```
@@ -91,7 +91,7 @@ Asenna Djangoprojektin riippuvuudet:
 pip install -r requirements.txt
 ```
 
-Avaa .env-tiedosto nano editorilla:
+Avaa `.env`-tiedosto `nano` editorilla:
 ```
 nano .env
 ```
@@ -105,7 +105,7 @@ DB_HOST=localhost
 DB_PORT=5432
 ```
 
-Tallenna ja poistu `ctrl+o`, `ente`, `ctrl+x`
+Tallenna ja poistu `ctrl`+`o`, `ente`, `ctrl`+`x`
 
 Suorita migraatio:
 ```
@@ -152,7 +152,7 @@ SocketMode=0660
 [Install]
 WantedBy=sockets.target
 ```
-Tallenna muutokset `ctrl+o`, `enter`, `ctrl+x`
+Tallenna muutokset `ctrl`+`o`, `enter`, `ctrl`+`x`
 
 Luo tiedosto `gunicorn.service`
 ```
@@ -188,7 +188,7 @@ PrivateTmp=true
 [Install]
 WantedBy=multi-user.target
 ```
-Tallenna muutokset `ctrl+o`, `enter`, `ctrl+x`
+Tallenna muutokset `ctrl`+`o`, `enter`, `ctrl`+`x`
 
 # NGINX-konfiguraatio
 Siirry hakemistoon `/etc/nginx/sites-enabled/`:
@@ -218,7 +218,7 @@ Luo määritys staattisille tiedostoille:
         }
 ```
 
-Tallenna muutokset `ctrl+o`, `enter`, `ctrl+x`
+Tallenna muutokset `ctrl`+`o`, `enter`, `ctrl`+`x`
 
 Anna tarvittavat oikeudet ensimmäisen käyttäjän kotihakemistoon:
 ```
