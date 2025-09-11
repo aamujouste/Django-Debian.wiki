@@ -47,7 +47,7 @@ psql
 ```
 
 Luo tietokanta varasto ja käyttäjä stockuser sekä määrittele käyttöoikeudet:
-```
+```sql
 CREATE USER stockuser WITH PASSWORD 'Q2werty7';
 CREATE DATABASE varasto;
 ALTER DATABASE varasto OWNER TO stockuser;
