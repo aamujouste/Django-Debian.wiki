@@ -2,7 +2,7 @@
 Jos palvelinta ollaan asentamassa aiemmin luotuun virtuaalikoneeseen, asennus voidaan tehdä tämän tiivistetyn ohjeen mukaisesti. Ohjeessa ne tehdään `sudo`-komennon avulla
 
 ## Käyttäjän luominen
-Tehdään ensimmäisestä käyttäjästä `sudoers`-ryhmän jäsen.
+Tehdään ensimmäisestä käyttäjästä `sudoers`-ryhmän jäsen. Jos olet kirjautunut pääkäyttötunnuksella (`root`), voit tehdä luonnin suoraan. Jos olet tavallisena käyttäjänä, viahda pääkäyttäjäksi `su -l` komennolla.
 ```shel
 usermod -aG sudo user
 ```
