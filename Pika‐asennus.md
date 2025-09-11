@@ -2,7 +2,10 @@
 Jos palvelinta ollaan asentamassa aiemmin luotuun virtuaalikoneeseen, asennus voidaan tehdä tämän tiivistetyn ohjeen mukaisesti. Ohjeessa ne tehdään `sudo`-komennon avulla
 
 ## Käyttäjän luominen
-
+Tehdään ensimmäisestä käyttäjästä `sudoers`-ryhmän jäsen.
+```shel
+usermod -aG sudo user
+```
 ## Tarvittavien pakettien asennus
 ```
 sudo apt-get install postgres postgres-contrib
@@ -16,3 +19,19 @@ sudo apt install git
 ```
 sudo apt install
 ```
+
+## Tietokannan luonti
+
+## Repositorion kloonaus
+
+## Virtuaaliympäristön luonti
+
+## Migraatio
+
+## Staattiset elementit
+
+## Gunicorn-asennus
+
+## Palveluiden automaattinen käynnistys
+
+# NGINX-konfiguraatio
