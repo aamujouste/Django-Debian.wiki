@@ -105,7 +105,7 @@ DB_HOST=localhost
 DB_PORT=5432
 ```
 
-Tallenna ja poistu `ctrl`+`o`, `ente`, `ctrl`+`x`
+Tallenna ja poistu `ctrl`+`o`, `enter`, `ctrl`+`x`
 
 Suorita migraatio:
 ```
@@ -135,7 +135,7 @@ sudo nano gunicorn.socket
 ```
 
 Lisää tiedostoon seuraavat rivit:
-```
+```sql
 [Unit]
 Description=gunicorn socket
 
@@ -160,7 +160,7 @@ sudo nano gunicorn.service
 ```
 
 Lisää tiedostoon seuraavat rivit:
-```
+```sql
 [Unit]
 Description=gunicorn daemon
 Requires=gunicorn.socket
@@ -202,7 +202,7 @@ sudo nano default
 ```
 
 Muokkaa oletussivun lataus `location /` muotoon:
-```
+```sql
         # Redirect home to Gunicorn server's socket defined in etc/systemd/system/gunicorn.sock
 	location / {
         	include proxy_params;
@@ -211,7 +211,7 @@ Muokkaa oletussivun lataus `location /` muotoon:
 ```
 
 Luo määritys staattisille tiedostoille:
-```
+```sql
         # Redirect path to static files to correct directory
         location /static/ {
                 alias /home/mikav/varasto/staticfiles/;
