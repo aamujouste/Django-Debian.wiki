@@ -60,6 +60,7 @@ Poistu tulkista ja palaa takaisin ensimmäiseksi käyttäjäksi
 exit
 exit
 ```
+
 ## Repositorion kloonaus
 Varmista, että olet ensimmäisenä käyttäjänä (user) kotihakemistossa.
 
@@ -68,13 +69,24 @@ Koloonaa **Githubista** sovelluksen repositorio
 git clone https://github.com/dildorababaerova/varasto
 ```
 
-Siirry varasto-hakemistoon.
+Siirry `varasto`-hakemistoon.
 ```
 cd varasto
 ```
+
 ## Virtuaaliympäristön luonti
+Luo Python-virtuaaliympäristö:
+```
+python3 -m venv .venv
+```
+
+Aktivoi virtuaaliympäristö:
+```
+source .venv/bin/activate
+```
 
 ## Django
+
 
 ## Staattiset elementit
 
