@@ -23,16 +23,48 @@ sudo apt install git
 ```
 
 ```
-sudo apt install
+sudo apt install python3-pip
+```
+
+```
+apt install python3-venv
 ```
 
 ## Tietokannan luonti
+Aseta `postgres`-käyttäjän salasana
+```
+sudo passwd postgres
+```
 
+Vaihda käyttäjäksi postgres
+```
+sudo su postgres
+```
+
+Käynnistä SQL-tulkki
+```
+psql
+```
+
+Luo tietokanta varasto ja käyttäjä stockuser sekä määrittele käyttöoikeudet:
+```
+CREATE USER stockuser WITH PASSWORD 'Q2werty7';
+CREATE DATABASE varasto;
+ALTER DATABASE varasto OWNER TO stockuser;
+GRANT ALL PRIVILEGES ON DATABASE varasto TO postgres;
+```
+
+Poistu tulkista ja palaa takaisin ensimmäiseksi käyttäjäksi
+```
+\q
+exit
+exit
+```
 ## Repositorion kloonaus
 
 ## Virtuaaliympäristön luonti
 
-## Migraatio
+## Django
 
 ## Staattiset elementit
 
