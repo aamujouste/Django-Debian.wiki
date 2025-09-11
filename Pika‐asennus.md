@@ -7,16 +7,21 @@ Tehdään ensimmäisestä käyttäjästä `sudoers`-ryhmän jäsen. Jos olet kir
 su -l
 usermod -aG sudo user
 ```
+Käynnistä kone uudelleen ja kirjaudu ensimmäisen käyttäjän tunnuksella.
+
 ## Tarvittavien pakettien asennus
 ```
 sudo apt-get install postgres postgres-contrib
 ```
+
 ```
 sudo apt-get install nginx
 ```
+
 ```
 sudo apt install git
 ```
+
 ```
 sudo apt install
 ```
