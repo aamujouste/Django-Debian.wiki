@@ -203,9 +203,8 @@ sudo nano default
 
 Muokkaa oletussivun lataus `location /` muotoon:
 ```sql
-        # Redirect home to Gunicorn server's socket defined in etc/systemd/system/gunicorn.sock
+               # Redirect home to Gunicorn server's socket defined in etc/systemd/system/gunicorn.sock
 	location / {
-        	include proxy_params;
         	proxy_pass http://unix:/run/gunicorn.sock;
     	}
 ```
@@ -233,6 +232,21 @@ sudo chmod 711 /home/user/varasto
 Anna tarvittavat oikeudet ensimmäisen staattisiin tiedostoihin:
 ```
 sudo chmod 755 /home/user/varasto/staticfiles
+```
+
+Gunicorn-sovellus käynnistetään WSGI-tiedostosta:
+```
+gunicorn order_from_stock.wsgi:application
+```
+
+käynnistetään komennolla:
+```
+sudo systemctl enable --now gunicorn.socket
+```
+
+NGINX-konfiguraation muutokset edellyttävät palvelimen uudelleen käynnistämisen komennolla
+```
+service nginx restart
 ```
 
 Käynnistä kone uudelleen ja testaa toimivatko sivut oikein.
