@@ -239,12 +239,12 @@ Gunicorn-sovellus käynnistetään WSGI-tiedostosta:
 gunicorn order_from_stock.wsgi:application
 ```
 
-käynnistetään komennolla:
+Käynnistetään komennolla:
 ```
 sudo systemctl enable --now gunicorn.socket
 ```
 
-NGINX-konfiguraation muutokset edellyttävät palvelimen uudelleen käynnistämisen komennolla
+NGINX-konfiguraation muutokset edellyttävät palvelimen uudelleen käynnistämisen
 ```
 service nginx restart
 ```
