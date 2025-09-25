@@ -2,7 +2,23 @@
 Jotta pääkäyttäjät pääsevät hallitsemaan PostgreSQL-palvelinta verkkoyhteyden kautta ilman SSH-tunnelointia, on aktivoitava verkkokortti kuuntelemaan TCP-porttia `5432` ja sallittava yhteydet VMware NAT-verkon IP-osoittiesta. Tämä edellyttää muutoksia `postgresql.conf` ja `pg_hba.conf` tiedostoihin. Ne löytyvät `etc/postgresql/17/main`-hakemistosta. Muokkaaminen vaatii pääkäyttöoikeudet
 
 ## Postgresql.conf
+Tiedostoon lisätään rivi `listen_addresses` otsikon Connections and authentication alle:
 
+```
+#------------------------------------------------------------------------------
+# CONNECTIONS AND AUTHENTICATION
+#------------------------------------------------------------------------------
+
+# - Connection Settings -
+
+listen_addresses = '*'          # what IP address(es) to listen on;
+                                        # comma-separated list of addresses;
+                                        # defaults to 'localhost'; use '*' for all
+                                        # (change requires restart)
+port = 5432                             # (change requires restart)
+max_connections = 100                   # (change requires restart)
+#reserved_connections = 0               # (change requires restart)
+```
 
 ## pg_hba.conf
 Tiedostoon lisätään seuraavat rivit sallimaan tietokantojen käyttö ja replikointi oman lähiverkon `192.168.196.0/24` osoitteista:
