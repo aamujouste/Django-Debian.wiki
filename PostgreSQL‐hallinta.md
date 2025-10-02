@@ -44,3 +44,17 @@ host    replication     all             127.0.0.1/32            scram-sha-256
 host    replication     all             192.168.196.0/24        scram-sha-256
 host    replication     all             ::1/128                 scram-sha-256
 ```
+
+# pgadmin 4
+Hallintaa varten asennetaan **pgadmin 4** Windows-virtuaalikoneeseen. Ohjelma ladataan [pgadmin.org:in sivuilta](https://www.pgadmin.org/download/pgadmin-4-windows/). Jos asennuksen jälkeen yhteyden muodostus `postgres`-tunnuksella ei onnistu, muutetaan tilapäisesti `pg_hba.conf`-tiedostosta oman lähiverkon salausmetodiksi `trust` ja varmistetaan, että pääkäyttötunnukselle on määritelty salasana. Tämän jälkeen testataan yhteyden muodostus. Jos se toimii, voidaan palauttaa salaus alkuperäiseksi tai käyttää Windows-pohjaisen palvelimen `mds`-asetusta.
+
+# DBeaver
+Tietokantojen käsittelyä ja datan syöttämistä varten asennetaan **DBeaver Community edition**, [dbeaver.io:n sivuilta](https://dbeaver.io/download/). Ohjelman versiossa 25.2 on virhe postgreSQL:n JDBC-ajurin latauslinkissä. Tästä syystä ajuri pitää ladata erikseen [postgresql.org:n ajurisivuilta](https://jdbc.postgresql.org/download/).
+
+<img width="1004" height="590" alt="image" src="https://github.com/user-attachments/assets/146a24e1-9c7c-400c-a919-3d5ea00214c7" />
+
+1. Siirry ajurin asetuksiin
+2. Valitse Library-välilehti
+3. Poista alkuperäiset linkit, mutta jätä lisenssitiedosto
+4. Lisää ladattu ajuri (se kannattaa kopioida omaan hakemistoon, esim. `C:\JDBC`)
+Tallenna asetukset ja testaa yhteyden toiminta.
