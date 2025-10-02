@@ -58,3 +58,4 @@ Tietokantojen käsittelyä ja datan syöttämistä varten asennetaan **DBeaver C
 3. Poista alkuperäiset linkit, mutta jätä lisenssitiedosto
 4. Lisää ladattu ajuri (se kannattaa kopioida omaan hakemistoon, esim. `C:\JDBC`)
 Tallenna asetukset ja testaa yhteyden toiminta.
+
