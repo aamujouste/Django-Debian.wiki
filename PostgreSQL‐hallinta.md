@@ -62,6 +62,6 @@ Tallenna asetukset ja testaa yhteyden toiminta.
 # SQL Power Architect
 Tietokantojen taulujen suunnitteluun ja luontiskriptien tekemiseen voi käyttää SQL Power Architect -sovellusta. Sen voi ladata [Best of BI:n sivustolta](https://bestofbi.com/architect-download/). Seuraavassa kuvassa on sovelluksen avulla suunniteltu laiterekisteri.
 
-<img width="1009" height="613" alt="image" src="https://github.com/user-attachments/assets/f49d3c96-45e3-43fa-b5e8-de6a0a2e2072" />
+<img width="589" height="451" alt="image" src="https://github.com/user-attachments/assets/e0f69800-fa21-4d3a-94a2-45f2b3936a9b" />
 
 # Tietokantaraportointi
